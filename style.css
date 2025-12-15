@@ -1,0 +1,15 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f5f9ff;color:#0a1f44}
+.hero-logo{height:100vh;background:black;display:flex;justify-content:center;align-items:center}
+.hero-logo img{max-width:380px;width:80%;opacity:0;animation:logoFade 1.8s ease forwards}
+@keyframes logoFade{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+.productos{text-align:center;padding:40px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;max-width:1100px;margin:auto}
+.card{background:white;padding:20px;border-radius:10px;opacity:0;transform:translateY(40px);transition:.6s}
+.card.show{opacity:1;transform:translateY(0)}
+.card:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 15px 30px rgba(0,0,0,.15)}
+.card img{width:100%;border-radius:10px}
+.buy-btn{display:inline-block;background:#1e90ff;color:white;padding:10px 20px;border-radius:5px;text-decoration:none;font-weight:bold;transition:.3s}
+.buy-btn:hover{transform:scale(1.05);box-shadow:0 0 15px rgba(30,144,255,.6)}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;font-size:30px;padding:15px;border-radius:50%;text-decoration:none;z-index:1000}
+footer{background:#0a1f44;color:white;text-align:center;padding:15px;margin-top:40px}

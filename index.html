@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MM Style | Tienda Oficial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero-logo">
+    <img src="logo.png" alt="MM Style Logo">
+</section>
+
+<section class="productos" id="productos">
+    <h2>Productos</h2>
+
+    <div class="grid">
+        <div class="card"><img src="https://via.placeholder.com/300"><h3>Playera Negra</h3><p>$290 MXN</p><a href="https://buy.stripe.com/test_00w8wO3LR5Ys6QZ38M6wE00" class="buy-btn" target="_blank">Comprar</a></div>
+        <div class="card"><img src="https://via.placeholder.com/300"><h3>Playera Blanca</h3><p>$290 MXN</p><a href="https://buy.stripe.com/test_00w8wO3LR5Ys6QZ38M6wE00" class="buy-btn" target="_blank">Comprar</a></div>
+        <div class="card"><img src="https://via.placeholder.com/300"><h3>Hoodie Azul</h3><p>$290 MXN</p><a href="https://buy.stripe.com/test_00w8wO3LR5Ys6QZ38M6wE00" class="buy-btn" target="_blank">Comprar</a></div>
+        <div class="card"><img src="https://via.placeholder.com/300"><h3>Sudadera</h3><p>$290 MXN</p><a href="https://buy.stripe.com/test_00w8wO3LR5Ys6QZ38M6wE00" class="buy-btn" target="_blank">Comprar</a></div>
+        <div class="card"><img src="https://via.placeholder.com/300"><h3>Gorra</h3><p>$290 MXN</p><a href="https://buy.stripe.com/test_00w8wO3LR5Ys6QZ38M6wE00" class="buy-btn" target="_blank">Comprar</a></div>
+    </div>
+</section>
+
+<a href="https://wa.me/525637160012?text=Hola,%20quiero%20comprar%20en%20MM%20Style"
+   class="whatsapp" target="_blank">💬</a>
+
+<footer>
+    <p>© 2025 MM Style</p>
+</footer>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".card");
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add("show");
+    });
+  }, { threshold: 0.2 });
+  cards.forEach(card => observer.observe(card));
+});
+</script>
+
+</body>
+</html>
